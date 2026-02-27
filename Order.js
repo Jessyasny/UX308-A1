@@ -20,7 +20,7 @@ function reserving(sInput) {
   let aReturn = [];
   currentState = welcoming
   if (sInput.toLowerCase().startsWith('y')) {
-    aReturn.push(`Do you want it hot or iced?`);
+    aReturn.push(`Awesome! it will be ready soon.);
   } else {
     aReturn.push("Come back another day for a drink!");
     aReturn.push("Maybe next time");
