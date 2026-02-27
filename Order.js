@@ -11,8 +11,8 @@ export function clearInput(){
 function welcoming() {
   let aReturn = [];
   currentState = reserving;
-  aReturn.push("Welcome to Rich's Acton Rapid Test.");
-  aReturn.push("Would you like to reserve a rapid test kit?");
+  aReturn.push("Welcome to Coffee Shop.");
+  aReturn.push("Would you like to place an order?");
   return aReturn;
 }
 
